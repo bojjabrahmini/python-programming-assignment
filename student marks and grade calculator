@@ -1,0 +1,39 @@
+# Student Marks and Grade Calculator
+
+print("STUDENT MARKSHEET")
+
+name = input("Enter student name: ")
+
+# Get marks for five subjects
+subject1 = float(input("Enter marks in Subject 1: "))
+subject2 = float(input("Enter marks in Subject 2: "))
+subject3 = float(input("Enter marks in Subject 3: "))
+subject4 = float(input("Enter marks in Subject 4: "))
+subject5 = float(input("Enter marks in Subject 5: "))
+
+# Calculate total and percentage
+total = subject1 + subject2 + subject3 + subject4 + subject5
+
+percentage = (total / 500) * 100
+
+# Calculate grade
+if percentage >= 90:
+    grade = "A"
+elif percentage >= 80:
+    grade = "B"
+elif percentage >= 70:
+    grade = "C"
+elif percentage >= 60:
+    grade = "D"
+else:
+    grade = "Fail"
+
+# Display results
+print("\n------ STUDENT MARKSHEET ------")
+
+print("Student Name:", name)
+print("Total Marks:", total, "/ 500")
+print("Percentage:", percentage, "%")
+print("Grade:", grade)
+
+print("-------------------------------")
